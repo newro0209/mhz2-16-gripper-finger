@@ -1,0 +1,26 @@
+{
+    "fileFormatVersion": "1",
+    "parameterSets": {
+        "New set 1": {
+            "$fn": "48",
+            "attachment_width": "14",
+            "closed_face_gap": "4",
+            "finger_thickness": "5",
+            "finger_width": "14",
+            "grip_diameter": "10",
+            "grip_style": "serrated",
+            "hole_spacing": "8",
+            "hole_top_offset": "4",
+            "plate_thickness": "6",
+            "render_mode": "assembly",
+            "screw_clear_d": "3.3999999999999999",
+            "screw_head_d": "6.2000000000000002",
+            "screw_head_depth": "3.2000000000000002",
+            "serration_depth": "0.59999999999999998",
+            "serration_pitch": "2",
+            "stroke_per_finger": "3",
+            "tip_extension": "15",
+            "vee_angle": "90"
+        }
+    }
+}
